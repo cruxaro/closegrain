@@ -1,0 +1,19 @@
+[
+  {"file":"safe.go","complete":true,"findings":[]},
+  {"file":"leak.go","complete":true,"findings":[["leak","file-leak","definite",6]]},
+  {"file":"branch.go","complete":true,"findings":[["maybeLeak","file-leak","possible",6]]},
+  {"file":"alias.go","complete":true,"findings":[["alias","use-after-close","definite",12]]},
+  {"file":"rebind.go","complete":true,"findings":[["rebind","file-leak","definite",11]]},
+  {"file":"helper.go","complete":true,"findings":[["helper","use-after-close","definite",13]]},
+  {"file":"returned.go","complete":true,"findings":[]},
+  {"file":"loop.go","complete":true,"findings":[]},
+  {"file":"loop_leak.go","complete":true,"findings":[["loopLeak","file-leak","possible",7]]},
+  {"file":"zero.go","complete":true,"findings":[["nilFile","nil-file","definite",7]]},
+  {"file":"guard.go","complete":true,"findings":[]},
+  {"file":"guard_summary.go","complete":true,"findings":[["afterHelper","use-after-close","possible",13]]},
+  {"file":"lifo.go","complete":true,"findings":[["lifo","double-close","definite",6]]},
+  {"file":"arguments.go","complete":true,"findings":[["closeThenRead","use-after-close","possible",7]]},
+  {"file":"ignored_error.go","complete":true,"findings":[["ignored","nil-file","possible",7],["ignored","nil-file","possible",8]]},
+  {"file":"unsupported.go","complete":false,"findings":[]},
+  {"file":"shadow.go","complete":false,"findings":[]}
+]
