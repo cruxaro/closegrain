@@ -4,7 +4,12 @@ Closegrain checks how Go functions use and close files. It follows file aliases 
 
 ## Install and run
 
-Build from a checkout with Go 1.25 or later. It has no third-party dependencies.
+Build with Go 1.25 or later. Closegrain has no third-party dependencies.
+
+Download the [v0.1.0 source archive and SHA-256 manifest](https://github.com/cruxaro/closegrain/releases/tag/v0.1.0)
+with access to the private repository. Verify the archive with
+`shasum -a 256 -c SHA256SUMS` before extracting it. Run the commands below
+from the extracted directory or a source checkout.
 
 ```sh
 go install ./cmd/closegrain
